@@ -1,5 +1,5 @@
 # Liste de blocage de CastTV, écrite pour CastTV. Tous droits réservés.
-# Version : 3
+# Version : 4
 #
 # Les lignes qui commencent par # sont des notes. Garder les titres entre [ ] et la dernière ligne « # fin ».
 # À chaque changement, augmenter le numéro de version.
@@ -537,6 +537,31 @@ show-creative1.com
 aichouphaugn.com
 paupsoborofoow.net
 adtrafficquality.google
+
+# Trouvées avec le relevé de l'appli (Dailymotion)
+servenobid.com
+receptivity.io
+zmaticoo.com
+kueezrtb.com
+loopme.me
+loopmertb.com
+smilewanted.com
+admatic.de
+ingage.tech
+nextmillmedia.com
+minutemedia-prebid.com
+yellowblue.io
+appocean.media
+presage.io
+mediasquare.fr
+marphezis.com
+vrtcal.com
+4dex.io
+cpmstar.com
+a-mo.net
+pbstck.com
+w.inmobi.com
+qsearch-a.akamaihd.net
 
 [mots]
 # Morceaux d'adresse typiques d'une pub, même chez un serveur inconnu.
