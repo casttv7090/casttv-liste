@@ -2,14 +2,11 @@
   "publicites": true,
   "formats": {
     "banniere": true,
-    "plein_ecran": true,
     "ouverture": true
   },
   "emplacements": {
     "accueil": true,
     "telecommande": true,
-    "ouverture_web": true,
     "ouverture_appli": true
-  },
-  "pause_plein_ecran_minutes": 0
+  }
 }
