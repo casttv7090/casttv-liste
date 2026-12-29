@@ -1,0 +1,15 @@
+{
+  "publicites": true,
+  "formats": {
+    "banniere": true,
+    "plein_ecran": true,
+    "recompensee": false
+  },
+  "emplacements": {
+    "accueil": true,
+    "ouverture_web": true,
+    "fin_de_diffusion": true,
+    "recompense": false
+  },
+  "pause_plein_ecran_minutes": 0
+}
